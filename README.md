@@ -1,0 +1,2 @@
+# Trippy
+A Travel Website
